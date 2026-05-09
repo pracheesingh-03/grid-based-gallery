@@ -1,0 +1,84 @@
+/* Basic Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f8f9fa;
+  color: #333;
+}
+
+/* Sticky Header */
+.sticky-nav {
+  background-color: #4a90e2;
+  color: white;
+  padding: 15px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.sticky-nav h1 {
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+nav {
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Gallery Layout */
+.gallery {
+  padding: 20px;
+  text-align: center;
+}
+
+.gallery img {
+  display: inline-block;
+  width: 30%;
+  margin: 1.5%;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #222;
+  color: white;
+  margin-top: 30px;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+  .gallery img {
+    width: 45%;
+  }
+}
+
+@media (max-width: 600px) {
+  .gallery img {
+    width: 90%;
+  }
+}
